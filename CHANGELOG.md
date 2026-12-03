@@ -11,3 +11,7 @@ Registro das melhorias aplicadas ao projeto, em etapas pequenas.
   - adicionados `type="button"`, `aria-expanded` e `aria-controls="nav-links"`;
   - ícone marcado com `aria-hidden="true"` para não ser lido pelo leitor de tela.
 - `script.js` passa a atualizar `aria-expanded` e o `aria-label` ("Abrir menu" / "Fechar menu") a cada clique, mantendo o estado sincronizado com o menu visível.
+
+### Correções
+- Menu mobile passa a fechar automaticamente ao clicar em um link, evitando que ele fique aberto sobre o conteúdo após a navegação.
+- Lógica de abrir/fechar centralizada na função `toggleMenu`, mantendo ícone e atributos ARIA sincronizados em todos os casos.
