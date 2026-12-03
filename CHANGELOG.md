@@ -1,0 +1,13 @@
+# Changelog
+
+Registro das melhorias aplicadas ao projeto, em etapas pequenas.
+
+## [Não publicado]
+
+### Acessibilidade
+- `lang` do documento alterado de `en` para `pt-BR`, para que leitores de tela e tradutores automáticos usem a pronúncia e o idioma corretos.
+- Botão do menu mobile:
+  - corrigido o atributo `arial-label` (erro de digitação, era ignorado pelo navegador) para `aria-label`;
+  - adicionados `type="button"`, `aria-expanded` e `aria-controls="nav-links"`;
+  - ícone marcado com `aria-hidden="true"` para não ser lido pelo leitor de tela.
+- `script.js` passa a atualizar `aria-expanded` e o `aria-label` ("Abrir menu" / "Fechar menu") a cada clique, mantendo o estado sincronizado com o menu visível.
