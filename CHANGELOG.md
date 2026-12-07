@@ -18,3 +18,6 @@ Registro das melhorias aplicadas ao projeto, em etapas pequenas.
 - Botões "Quero esse plano" agora abrem o WhatsApp com o nome do plano escolhido na mensagem.
 - Links externos do WhatsApp padronizados para abrir em nova aba com `rel="noopener noreferrer"`.
 - Links "Entrar" e "Cadastre-se" ocultados (comentados no HTML) até a implementação do login, pois apontavam para seções inexistentes.
+
+### Removido
+- Seção "Resultados" (depoimentos e antes/depois de exemplo), junto com o link no menu e o arquivo `resultados.css`. A seção continha apenas conteúdo fictício, e a decisão é não exibir depoimentos de clientes.
