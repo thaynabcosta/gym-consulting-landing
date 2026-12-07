@@ -15,3 +15,6 @@ Registro das melhorias aplicadas ao projeto, em etapas pequenas.
 ### Correções
 - Menu mobile passa a fechar automaticamente ao clicar em um link, evitando que ele fique aberto sobre o conteúdo após a navegação.
 - Lógica de abrir/fechar centralizada na função `toggleMenu`, mantendo ícone e atributos ARIA sincronizados em todos os casos.
+- Botões "Quero esse plano" agora abrem o WhatsApp com o nome do plano escolhido na mensagem.
+- Links externos do WhatsApp padronizados para abrir em nova aba com `rel="noopener noreferrer"`.
+- Links "Entrar" e "Cadastre-se" ocultados (comentados no HTML) até a implementação do login, pois apontavam para seções inexistentes.
