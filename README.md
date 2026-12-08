@@ -1,5 +1,7 @@
 # Landing Page - Consultoria de Treino
 
+🔗 **Acesse:** https://consultoria-fk.netlify.app/
+
 ![Preview da Landing Page](./home-page.png)
 
 Landing page desenvolvida para divulgação de uma consultoria de treino personalizada, com foco em apresentar os serviços oferecidos, gerar credibilidade através de resultados reais e facilitar o contato com potenciais clientes.
