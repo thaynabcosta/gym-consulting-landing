@@ -36,6 +36,8 @@ Landing page desenvolvida para divulgação de uma consultoria de treino persona
 
 ```text
 .
+├── scripts
+│   └── gerar_imagens.py
 ├── src
 │   ├── css
 │   │   ├── navbar.css
@@ -43,15 +45,10 @@ Landing page desenvolvida para divulgação de uma consultoria de treino persona
 │   │   ├── sobre.css
 │   │   ├── style.css
 │   │   └── variables.css
-│   │
 │   ├── images
-│   │   ├── background-mobile.png
-│   │   ├── logo_fk_v2.png
-│   │   └── pendente.jfif
-│   │
 │   └── js
 │       └── script.js
-│
+├── CHANGELOG.md
 ├── index.html
 ├── .gitignore
 └── README.md
@@ -89,11 +86,12 @@ A interface foi desenvolvida utilizando **Mobile First**, adaptando-se para dife
 
 ## 🚧 Melhorias pendentes
 
-- [ ] Substituir imagens temporárias pelas imagens oficiais do cliente
-- [ ] Adicionar links reais para contato
-- [ ] Melhorar SEO
+- [x] Adicionar links reais para contato
+- [x] Melhorar SEO e compartilhamento (meta tags, Open Graph, favicon)
+- [x] Corrigir acessibilidade do menu mobile
+- [ ] Otimizar performance das imagens e fontes
+- [ ] Publicar (deploy)
 - [ ] Adicionar animações suaves
-- [ ] Otimizar acessibilidade
 
 ---
 
@@ -114,6 +112,17 @@ cd gym-consulting-landing
 Abra o arquivo `index.html` em qualquer navegador.
 
 ---
+
+## 🧭 Roadmap
+
+A landing page é a primeira etapa de um sistema de gerenciamento de consultoria, com perfis de acesso:
+
+- **Admin**: gerencia usuários, planos e assinaturas
+- **Consultor**: acompanha seus alunos e cadastra treinos
+- **Aluno com plano ativo**: acessa seu treino e acompanhamento
+- **Aluno cadastrado (sem plano)**: acesso básico à conta
+
+As melhorias aplicadas em cada etapa estão registradas no [CHANGELOG](./CHANGELOG.md).
 
 ## 👩‍💻 Desenvolvedora
 
