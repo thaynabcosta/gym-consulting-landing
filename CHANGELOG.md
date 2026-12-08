@@ -39,3 +39,4 @@ Registro das melhorias aplicadas ao projeto, em etapas pequenas.
 ### Documentação
 - README convertido de UTF-16 para UTF-8, corrigindo a exibição de acentos e emojis.
 - README atualizado: estrutura de pastas, melhorias pendentes e nova seção de roadmap.
+- README: novos previews (desktop e mobile), funcionalidades e tecnologias atualizadas, seções de deploy e roadmap.
