@@ -2,9 +2,12 @@
 
 🔗 **Acesse:** https://consultoria-fk.netlify.app/
 
-![Preview da Landing Page](./home-page.png)
+<p align="center">
+  <img src="docs/preview-desktop.png" alt="Versão desktop da landing page" width="68%">
+  <img src="docs/preview-mobile.png" alt="Versão mobile da landing page" width="24%">
+</p>
 
-Landing page desenvolvida para divulgação de uma consultoria de treino personalizada, com foco em apresentar os serviços oferecidos, gerar credibilidade através de resultados reais e facilitar o contato com potenciais clientes.
+Landing page desenvolvida para divulgação de uma consultoria de treino personalizada, com foco em apresentar os serviços oferecidos e facilitar o contato com potenciais clientes pelo WhatsApp. Projeto real, em produção, que está evoluindo para um sistema de gerenciamento de consultoria.
 
 > **Status:** 🚧 Em desenvolvimento
 
@@ -12,25 +15,30 @@ Landing page desenvolvida para divulgação de uma consultoria de treino persona
 
 ## ✨ Funcionalidades
 
-- Layout responsivo
-- Menu de navegação para dispositivos móveis
-- Header fixo (Sticky Navbar)
-- Seção inicial (Hero)
-- Seção "Sobre"
-- Seção de serviços
-- Componentes reutilizáveis
-- Organização modular dos estilos CSS
+- Layout responsivo, mobile first
+- Menu mobile acessível (fecha ao clicar em um link, com atributos ARIA)
+- Header fixo (sticky navbar) com rolagem suave entre as seções
+- Planos com botão direto para o WhatsApp, já com o nome do plano na mensagem
+- SEO e compartilhamento: meta tags, Open Graph (preview no WhatsApp) e favicon
+- Imagens otimizadas em WebP e carregamento sob demanda
+- Deploy automático a cada push na `main` (Netlify)
+- Estilos CSS organizados por seção
 
 ---
 
 ## 🚀 Tecnologias utilizadas
 
-- HTML5
-- CSS3
-- JavaScript (Vanilla JS)
-- Google Fonts
-- Font Awesome
-- Bootstrap Icons
+- HTML5, CSS3 e JavaScript (vanilla)
+- Google Fonts (Barlow Condensed), Font Awesome e Bootstrap Icons
+- Python + Pillow (scripts para gerar e otimizar imagens)
+- Netlify (hospedagem e deploy contínuo)
+
+---
+
+## 🚀 Deploy
+
+Publicado no Netlify, com deploy automático a cada push na branch `main`.
+Cada Pull Request gera uma prévia do site para conferência antes do merge.
 
 ---
 
