@@ -20,6 +20,7 @@ Registro das melhorias aplicadas ao projeto, em etapas pequenas.
 - Links "Entrar" e "Cadastre-se" ocultados (comentados no HTML) até a implementação do login, pois apontavam para seções inexistentes.
 - Domínio final definido nas meta tags (`canonical`, `og:url`, `og:image`).
 - Número de WhatsApp de exemplo substituído pelo número do cliente em todos os pontos de contato.
+- Círculo da Home passa a exibir a foto do treinador (o logo permanece no cabeçalho).
 
 ### Adicionado
 - `scripts/gerar_imagens.py`: gera favicon, apple-touch-icon e imagem de compartilhamento (Open Graph) a partir do logo. Requer Pillow (`pip install pillow`).

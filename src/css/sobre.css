@@ -8,6 +8,7 @@
 
     .sobre-image {
         width: clamp(260px, 70%, 380px);
+        height: auto;
         border-radius: 12px;
     }
 
