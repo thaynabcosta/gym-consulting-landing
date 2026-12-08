@@ -18,12 +18,15 @@ Registro das melhorias aplicadas ao projeto, em etapas pequenas.
 - Botões "Quero esse plano" agora abrem o WhatsApp com o nome do plano escolhido na mensagem.
 - Links externos do WhatsApp padronizados para abrir em nova aba com `rel="noopener noreferrer"`.
 - Links "Entrar" e "Cadastre-se" ocultados (comentados no HTML) até a implementação do login, pois apontavam para seções inexistentes.
+- Domínio final definido nas meta tags (`canonical`, `og:url`, `og:image`).
+- Número de WhatsApp de exemplo substituído pelo número do cliente em todos os pontos de contato.
 
 ### Adicionado
 - `scripts/gerar_imagens.py`: gera favicon, apple-touch-icon e imagem de compartilhamento (Open Graph) a partir do logo. Requer Pillow (`pip install pillow`).
 - SEO: `meta description`, `canonical` e `theme-color`.
 - Compartilhamento: tags Open Graph e Twitter Card, com imagem de 1200x630 para o preview de links no WhatsApp e nas redes.
 - Favicon e `apple-touch-icon`.
+- Deploy no Netlify, com publicação automática a cada push na `main`: https://consultoria-fk.netlify.app/
 
 ### Removido
 - Seção "Resultados" (depoimentos e antes/depois de exemplo), junto com o link no menu e o arquivo `resultados.css`. A seção continha apenas conteúdo fictício, e a decisão é não exibir depoimentos de clientes.
