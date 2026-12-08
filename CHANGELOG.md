@@ -27,6 +27,11 @@ Registro das melhorias aplicadas ao projeto, em etapas pequenas.
 
 ### Removido
 - Seção "Resultados" (depoimentos e antes/depois de exemplo), junto com o link no menu e o arquivo `resultados.css`. A seção continha apenas conteúdo fictício, e a decisão é não exibir depoimentos de clientes.
+- `src/images/pendente.jfif` (imagem sem uso).
 
 ### Pendente
 - Trocar `MEU-DOMINIO` pelo domínio real após o deploy (`canonical`, `og:url`, `og:image`).
+
+### Documentação
+- README convertido de UTF-16 para UTF-8, corrigindo a exibição de acentos e emojis.
+- README atualizado: estrutura de pastas, melhorias pendentes e nova seção de roadmap.
