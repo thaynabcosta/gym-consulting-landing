@@ -19,5 +19,14 @@ Registro das melhorias aplicadas ao projeto, em etapas pequenas.
 - Links externos do WhatsApp padronizados para abrir em nova aba com `rel="noopener noreferrer"`.
 - Links "Entrar" e "Cadastre-se" ocultados (comentados no HTML) até a implementação do login, pois apontavam para seções inexistentes.
 
+### Adicionado
+- `scripts/gerar_imagens.py`: gera favicon, apple-touch-icon e imagem de compartilhamento (Open Graph) a partir do logo. Requer Pillow (`pip install pillow`).
+- SEO: `meta description`, `canonical` e `theme-color`.
+- Compartilhamento: tags Open Graph e Twitter Card, com imagem de 1200x630 para o preview de links no WhatsApp e nas redes.
+- Favicon e `apple-touch-icon`.
+
 ### Removido
 - Seção "Resultados" (depoimentos e antes/depois de exemplo), junto com o link no menu e o arquivo `resultados.css`. A seção continha apenas conteúdo fictício, e a decisão é não exibir depoimentos de clientes.
+
+### Pendente
+- Trocar `MEU-DOMINIO` pelo domínio real após o deploy (`canonical`, `og:url`, `og:image`).
