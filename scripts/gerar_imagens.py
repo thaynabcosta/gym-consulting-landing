@@ -23,6 +23,9 @@ def icone_quadrado(tamanho, fundo=None, margem=0.08):
 # Favicon: fundo transparente
 icone_quadrado(32).save(IMG + 'favicon-32.png', optimize=True)
 
+icone_quadrado(640, fundo=BG + (255,), margem=0.19).convert('RGB').save(
+    IMG + 'logo-hero.png', optimize=True)
+
 # Apple touch icon: o iOS preenche transparência com preto, então usa fundo sólido
 icone_quadrado(180, fundo=BG + (255,), margem=0.12).convert('RGB').save(
     IMG + 'apple-touch-icon.png', optimize=True)
